@@ -1,11 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cargando...</title>
-</head>
-<body>
-    Se abrirá cuando nazca yisus
-</body>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a1423" />
+    <meta name="description" content="Un regalo de Navidad hecho con código y muchísimo amor." />
+    <title>Regalo de Navidad ♡</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/corazon.svg?v=3">
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-glow page-glow--top" aria-hidden="true"></div>
+    <div class="page-glow page-glow--bottom" aria-hidden="true"></div>
+
+    <header class="header container">
+      <a href="#inicio" class="header__brand" aria-label="Ir al inicio">
+        <span class="header__icon" aria-hidden="true">&lt;/&gt;</span>
+        <span>hecho por mí, para ti <p class="aclaracion">y un poquitico de chat</p></span>
+      </a>
+      <span class="header__date">NAVIDAD 2026 <span aria-hidden="true">✦</span></span>
+    </header>
+
+    <main>
+      <section class="intro container" id="inicio" aria-labelledby="intro-title">
+        <div class="intro__sparkle intro__sparkle--one" aria-hidden="true">✦</div>
+        <div class="intro__sparkle intro__sparkle--two" aria-hidden="true">✧</div>
+        <span class="eyebrow"><span class="eyebrow__dot"></span> Mi proyecto más especial del año</span>
+
+        <h1 id="intro-title">Este año aprendí a <em>crear</em> páginas web.<br />Hoy quise crear una <span class="text-gold">para ti.</span></h1>
+
+        <div class="intro__letter">
+          <p class="intro__salutation">Vida,</p>
+          <p>
+            Antes de mostrarte tu regalo, quiero darte las gracias. Por motivarme a entrar a Riwi,
+            por apoyarme mientras descubro este mundo de la programación y, sobre todo,
+            <strong>por confiar en mi potencial.</strong>
+          </p>
+          <p>
+            Cada cosa nueva que aprendí este año tiene un poquito de ese impulso que me diste.
+          </p>
+          <p class="intro__ending">Gracias por creer en mí. Te amuuuu <span aria-hidden="true">♡</span></p>
+        </div>
+
+        <div class="code-note" aria-label="Un mensaje escrito como código JavaScript">
+          <div class="code-note__top"><span class="code-note__lights" aria-hidden="true"><i></i><i></i><i></i></span><span>nosotros.js</span><span class="code-note__heart" aria-hidden="true">♥</span></div>
+          <p><span class="code-note__keyword">const</span> <span class="code-note__variable">miPersonaFavorita</span> = <span class="code-note__string">"tú"</span>;</p>
+          <p><span class="code-note__keyword">const</span> <span class="code-note__variable">nuestrosPlanes</span> = <span class="code-note__string">"infinitos"</span>;</p>
+          <p><span class="code-note__comment">// Y este apenas es el comienzo</span></p>
+        </div>
+
+        <a href="#regalo" class="intro__scroll">Hay una sorpresa esperándote <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+      <section class="surprise container" id="regalo" aria-labelledby="gift-title">
+        <span class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span> Es un regalo para los dos</span>
+        <h2 id="gift-title">Y ahora sí… <em>tu regalo.</em></h2>
+        <p class="surprise__subheading">Sé que te va a gustar. Tatataráaaaaan</p>
+        <p class="surprise__instruction" id="giftInstruction">Toca el moño para abrir tu regalo <span aria-hidden="true">✧</span></p>
+
+        <div class="gift-area" id="giftArea">
+          <div class="gift-area__halo" aria-hidden="true"></div>
+          <button
+            class="gift"
+            id="openGift"
+            type="button"
+            aria-label="Abrir tu regalo de Navidad"
+            aria-controls="reveal"
+            aria-expanded="false"
+          >
+            <span class="gift__lid" aria-hidden="true"><span class="gift__lid-ribbon"></span></span>
+            <span class="gift__bow" aria-hidden="true">
+              <span class="gift__bow-loop gift__bow-loop--left"></span>
+              <span class="gift__bow-loop gift__bow-loop--right"></span>
+              <span class="gift__bow-knot"></span>
+            </span>
+            <span class="gift__box" aria-hidden="true">
+              <span class="gift__horizontal-ribbon"></span>
+              <span class="gift__vertical-ribbon"></span>
+            </span>
+          </button>
+          <div class="confetti" id="confetti" aria-hidden="true"></div>
+        </div>
+
+        <div class="reveal" id="reveal" hidden>
+          <div class="reveal__eyebrow">¡SORPRESA! <span aria-hidden="true">✦</span></div>
+          <h3 id="revealTitle" tabindex="-1">¡Nos vamos a ver a <em>Rels B!</em></h3>
+          <p class="reveal__text">Te regalo mi tiempo y sé que de todas no hay mejor inversión
+            <br>Tú llegaste a mi vida y sacaste dentro 'e mí mi mejor versión
+            <br>No tengo miedo de decir al mundo que te quiero</p>
+
+          <figure class="ticket">
+            <a href="assets/tarjeta-regalo.webp" target="_blank" rel="noopener noreferrer" aria-label="Ver la tarjeta de regalo en tamaño completo">
+              <img
+                src="assets/tarjeta-regalo.webp"
+                alt="Tarjeta de regalo del Flakk Tour 2027 de Rels B, en Medellín el 14 de mayo de 2027, con dos entradas en Piso 3, Bloque 307, Fila Q, asientos 10 y 11."
+                width="1600"
+                height="900"
+              />
+            </a>
+            <figcaption>A repetir una noche contigo y con el Skinny<span aria-hidden="true">♥</span><br />Toca la imagen para verla más grande.</figcaption>
+          </figure>
+
+          <div class="reveal__details" aria-label="Información de nuestro plan">
+            <div><span class="reveal__detail-icon" aria-hidden="true">♫</span><span>RELS B · FLAKK TOUR</span></div>
+            <div><span class="reveal__detail-icon" aria-hidden="true">⌁</span><span>14 DE MAYO DE 2027</span></div>
+            <div><span class="reveal__detail-icon" aria-hidden="true">♡</span><span>MEDELLÍN</span></div>
+          </div>
+          <p class="reveal__seats">Piso 3 · Bloque 307 · Fila Q · Asientos 10 y 11</p>
+
+          <a href="assets/tarjeta-regalo.webp" download="Nuestro-regalo-Rels-B.webp" class="download-button">
+            <span aria-hidden="true">↓</span> Guardar nuestra tarjeta
+          </a>
+          <p class="reveal__closing">El mejor regalo no son las boletas, es poder vivirlo contigo. Te amo. ✨</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container"><span>Hecho con <strong>HTML + CSS + JavaScript</strong></span><span>para mi amorcituu</span></footer>
+  </body>
 </html>
